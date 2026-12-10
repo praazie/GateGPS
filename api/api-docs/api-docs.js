@@ -1050,11 +1050,7 @@
 
       '<nav class="ad-nav" id="ad-nav"></nav>' +
 
-      '<div class="ad-foot">' +
-      '<a href="' + esc(NOTICES) +
-      '" target="_blank" rel="noopener">' +
-      'Open-source notices</a>' +
-      '</div>' +
+
 
       '</aside>' +
 

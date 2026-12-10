@@ -53,7 +53,7 @@ body {
   --bg: #0c0a09;
   --panel: #141110;
   --ink: #f5f5f4;
-  --muted: #a8a29e;
+  --muted: #000000;
   --line: #292524;
   --soft: #1c1917;
   --accent: #fb923c;
@@ -407,7 +407,7 @@ body {
 
 .ad-btn {
   background: #00AA88;
-  color: white !important;
+  color: white;
   border: 0;
   border-radius: 9px;
   padding: 8px 14px;
@@ -433,10 +433,10 @@ body {
 .ad-chip {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 3px 10px;
+  border-radius: 9px;
+  padding: 5px 10px;
   font-size: .78rem;
-  color: var(--muted)
+  color: var(--ink)
 }
 
 .ad-chip.open {
