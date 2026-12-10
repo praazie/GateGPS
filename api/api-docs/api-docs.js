@@ -60,7 +60,6 @@
 
     search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
 
-    theme: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>',
 
     menu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
   };
@@ -346,7 +345,7 @@
         (op.open ? '' : " \\\n  -u 'EMAIL:PASSWORD'") +
         (b
           ? " \\\n  -H 'Content-Type: application/json' \\\n  -d '" +
-            b.replace(/'/g, "'\\''") + "'"
+          b.replace(/'/g, "'\\''") + "'"
           : '');
     }
 
@@ -367,7 +366,7 @@
       (op.open ? '' : ',\n    auth=("EMAIL", "PASSWORD")') +
       (b
         ? ',\n    headers={"Content-Type": "application/json"},\n    data=\'\'\'' +
-          b + '\'\'\''
+        b + '\'\'\''
         : '') +
       '\n)\nprint(res.json())';
   }
@@ -453,14 +452,14 @@
 
       (first
         ? '<div class="ad-code" style="margin-bottom:8px">' +
-          '<div class="ad-tabs">' +
-          '<span style="color:#a8a29e;font-size:.82rem;padding:4px 10px">' +
-          esc(first.sum) + '</span>' +
-          '<span class="sp"></span>' +
-          '<button class="cp" data-copy="' + esc(sample(first, 'curl')) +
-          '">Copy</button></div>' +
-          '<pre><code>' + esc(sample(first, 'curl')) +
-          '</code></pre></div>'
+        '<div class="ad-tabs">' +
+        '<span style="color:#a8a29e;font-size:.82rem;padding:4px 10px">' +
+        esc(first.sum) + '</span>' +
+        '<span class="sp"></span>' +
+        '<button class="cp" data-copy="' + esc(sample(first, 'curl')) +
+        '">Copy</button></div>' +
+        '<pre><code>' + esc(sample(first, 'curl')) +
+        '</code></pre></div>'
         : '') +
 
       '<h2 class="ad-h2">Browse by resource</h2>' +
@@ -548,11 +547,11 @@
 
           (j
             ? (tree(j.schema, 0) || '') +
-              '<details><summary>Example</summary>' +
-              '<div class="ad-code" style="margin-top:8px">' +
-              '<pre><code>' +
-              hl(JSON.stringify(ex(j.schema), null, 2)) +
-              '</code></pre></div></details>'
+            '<details><summary>Example</summary>' +
+            '<div class="ad-code" style="margin-top:8px">' +
+            '<pre><code>' +
+            hl(JSON.stringify(ex(j.schema), null, 2)) +
+            '</code></pre></div></details>'
             : '') +
 
           '</details>';
@@ -575,9 +574,9 @@
       (op.open
         ? ''
         : '<div><label>Email</label>' +
-          '<input data-f="email" autocomplete="username" placeholder="you@company.com"></div>' +
-          '<div><label>Password</label>' +
-          '<input data-f="pass" type="password" autocomplete="current-password"></div>') +
+        '<input data-f="email" autocomplete="username" placeholder="you@company.com"></div>' +
+        '<div><label>Password</label>' +
+        '<input data-f="pass" type="password" autocomplete="current-password"></div>') +
 
       pr.filter(function (x) {
         return x.in === 'path' || x.in === 'query';
@@ -595,8 +594,8 @@
 
       (bj
         ? '<label style="font-size:.78rem;color:var(--muted)">Body (JSON)</label>' +
-          '<textarea data-body spellcheck="false">' +
-          esc(bodyText(op)) + '</textarea>'
+        '<textarea data-body spellcheck="false">' +
+        esc(bodyText(op)) + '</textarea>'
         : '') +
 
       '<div style="margin-top:12px">' +
@@ -685,13 +684,13 @@
   function palDraw() {
     $('#ad-pl').innerHTML = pal.list.length
       ? pal.list.map(function (o, i) {
-          return '<button class="ad-pr' +
-            (i === pal.i ? ' on' : '') +
-            '" data-pick="' + esc(o.id) + '">' +
-            '<span class="ad-m ' + o.m + '">' + o.m + '</span>' +
-            '<span>' + esc(o.sum) + '</span>' +
-            '<small>' + esc(o.p) + '</small></button>';
-        }).join('')
+        return '<button class="ad-pr' +
+          (i === pal.i ? ' on' : '') +
+          '" data-pick="' + esc(o.id) + '">' +
+          '<span class="ad-m ' + o.m + '">' + o.m + '</span>' +
+          '<span>' + esc(o.sum) + '</span>' +
+          '<small>' + esc(o.p) + '</small></button>';
+      }).join('')
       : '<div class="ad-empty">No endpoints match</div>';
 
     var on = $('.ad-pr.on');
@@ -917,18 +916,7 @@
       }
 
       // Toggle and save the selected theme.
-      else if (t.hasAttribute('data-theme-toggle')) {
-        var nextTheme =
-          app.getAttribute('data-theme') === 'dark'
-            ? 'light'
-            : 'dark';
-
-        app.setAttribute('data-theme', nextTheme);
-
-        try {
-          localStorage.setItem('ad-theme', nextTheme);
-        } catch (e) { }
-      }
+      
 
       // Open or close the mobile sidebar.
       else if (t.hasAttribute('data-menu')) {
@@ -1054,62 +1042,59 @@
 
       '<aside class="ad-side">' +
 
-        '<button class="ad-brand" data-home aria-label="Overview">' +
-          '<b>' +
-          esc(S.info.title.replace(/\s*(Tracking\s+)?API$/i, '')) +
-          '</b>' +
-          '<span>API reference</span>' +
-        '</button>' +
+      '<button class="ad-brand" data-home aria-label="Overview">' +
+      '<b>' +
+      esc(S.info.title.replace(/\s*(Tracking\s+)?API$/i, '')) +
+      '</b>' +
+      '<span>API reference</span>' +
+      '</button>' +
 
-        '<nav class="ad-nav" id="ad-nav"></nav>' +
+      '<nav class="ad-nav" id="ad-nav"></nav>' +
 
-        '<div class="ad-foot">' +
-          '<a href="' + esc(NOTICES) +
-          '" target="_blank" rel="noopener">' +
-          'Open-source notices</a>' +
-        '</div>' +
+      '<div class="ad-foot">' +
+      '<a href="' + esc(NOTICES) +
+      '" target="_blank" rel="noopener">' +
+      'Open-source notices</a>' +
+      '</div>' +
 
       '</aside>' +
 
 
       '<div class="ad-main">' +
 
-        '<div class="ad-top">' +
+      '<div class="ad-top">' +
 
-          '<button class="ad-ico ad-menu" data-menu aria-label="Open navigation">' +
-            ICON.menu +
-          '</button>' +
+      '<button class="ad-ico ad-menu" data-menu aria-label="Open navigation">' +
+      ICON.menu +
+      '</button>' +
 
-          '<button class="ad-search" data-palopen>' +
-            ICON.search +
-            '<span>Search endpoints</span>' +
-            '<kbd>Ctrl K</kbd>' +
-          '</button>' +
+      '<button class="ad-search" data-palopen>' +
+      ICON.search +
+      '<span>Search endpoints</span>' +
+      '<kbd>Ctrl K</kbd>' +
+      '</button>' +
 
-          // Theme toggle button.
-          '<button class="ad-ico ad-theme" data-theme-toggle ' +
-          'aria-label="Toggle colour theme" title="Toggle theme">' +
-            ICON.theme +
-          '</button>' +
+      // Theme toggle button.
+     
 
-        '</div>' +
+      '</div>' +
 
-        '<main class="ad-view" id="ad-view"></main>' +
+      '<main class="ad-view" id="ad-view"></main>' +
 
       '</div>' +
 
 
       '<div class="ad-pal" id="ad-pal" hidden>' +
 
-        '<div class="ad-pbox">' +
+      '<div class="ad-pbox">' +
 
-          '<input id="ad-q" ' +
-          'placeholder="Search endpoints, paths or resources…" ' +
-          'autocomplete="off" aria-label="Search">' +
+      '<input id="ad-q" ' +
+      'placeholder="Search endpoints, paths or resources…" ' +
+      'autocomplete="off" aria-label="Search">' +
 
-          '<div class="ad-pl" id="ad-pl"></div>' +
+      '<div class="ad-pl" id="ad-pl"></div>' +
 
-        '</div>' +
+      '</div>' +
 
       '</div>';
 
