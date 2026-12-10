@@ -566,8 +566,7 @@
       (S.servers || []).map(function (s, i) {
         return '<option value="' + i + '"' +
           (i === srv ? ' selected' : '') + '>' +
-          esc((s.description || 'Server') + ' · ' + s.url) +
-          '</option>';
+          esc((s.description || 'Server') + ' · ' + s.url + op.p) + '</option>';
       }).join('') +
       '</select></div>' +
 
@@ -916,7 +915,7 @@
       }
 
       // Toggle and save the selected theme.
-      
+
 
       // Open or close the mobile sidebar.
       else if (t.hasAttribute('data-menu')) {
@@ -1075,7 +1074,7 @@
       '</button>' +
 
       // Theme toggle button.
-     
+
 
       '</div>' +
 
