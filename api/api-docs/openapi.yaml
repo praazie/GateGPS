@@ -13,8 +13,6 @@ info:
 servers:
   - url: https://gategps.com/api
     description: GateGPS Server
-  - url: https://demo.gategps.com/api
-    description: Demo Server
   - url: http://{host}:{port}/api
     description: Other Server
     variables:
