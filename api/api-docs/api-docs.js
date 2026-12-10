@@ -162,7 +162,10 @@
   function render() {
     var id = decodeURIComponent((location.hash || '').slice(1));
     if (!BY[id]) id = '';
-    if (id === cur && $('#ad-view').innerHTML) return;
+    if (id === cur && $('#ad-view').innerHTML) {
+      app.classList.remove('open');
+      return;
+    }
     cur = id;
     $('#ad-view').innerHTML = id ? opView(BY[id]) : home();
     sidebar();
@@ -219,6 +222,15 @@
   function wire() {
     app.addEventListener('click', function (e) {
       var t = e.target.closest('[data-op],[data-pick],[data-lang],[data-copy],[data-copy-code],[data-send],[data-home],[data-palopen],[data-theme-toggle],[data-menu],#ad-pal');
+      // Close mobile sidebar when the main content is tapped
+      if (
+        app.classList.contains('open') &&
+        !e.target.closest('.ad-side') &&
+        !e.target.closest('[data-menu]')
+      ) {
+        app.classList.remove('open');
+      }
+
       if (!t) return;
       if (t.id === 'ad-pal') { if (e.target === t) palClose(); return; }
       if (t.hasAttribute('data-op')) go(t.getAttribute('data-op'));
@@ -254,8 +266,8 @@
   /* ---------- boot ---------- */
   function start(spec) {
     S = spec; build();
-    var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
-    app.setAttribute('data-theme', dark ? 'dark' : 'light');
+    var savedTheme = localStorage.getItem('ad-theme') || 'light';
+app.setAttribute('data-theme', savedTheme);
     app.innerHTML = '<aside class="ad-side"><button class="ad-brand" data-home aria-label="Overview"><b>' + esc(S.info.title.replace(/\s*(Tracking\s+)?API$/i, '')) + '</b><span>API reference</span></span></button>' +
       '<nav class="ad-nav" id="ad-nav"></nav><div class="ad-foot"><a href="' + esc(NOTICES) + '" target="_blank" rel="noopener">Open-source notices</a></div></aside>' +
       '<div class="ad-main"><div class="ad-top"><button class="ad-ico ad-menu" data-menu aria-label="Menu">' + ICON.menu + '</button>' +
