@@ -5,10 +5,12 @@ body {
 }
 
 
+
+
 .ad-app {
   --bg: #fff;
   --panel: #fff;
-  --ink: #1c1917;
+  --ink: #1b1919;
   --muted: #78716c;
   --line: #e7e5e4;
   --soft: #f5f5f4;
@@ -28,6 +30,24 @@ body {
   color: var(--ink);
   -webkit-font-smoothing: antialiased
 }
+
+
+/* Ensure API documentation text uses the intended dark colour */
+.ad-app {
+  color: var(--ink);
+}
+
+.ad-app p,
+.ad-app li,
+.ad-app b,
+.ad-app strong,
+.ad-app summary,
+.ad-app h1,
+.ad-app h2,
+.ad-app h3 {
+  color: var(--ink);
+}
+
 
 .ad-app[data-theme=dark] {
   --bg: #0c0a09;
@@ -263,9 +283,6 @@ body {
   text-align: left
 }
 
-.ad-search:hover {
-  border-color: var(--muted)
-}
 
 .ad-search {
   min-width: 0;
