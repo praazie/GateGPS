@@ -5,253 +5,297 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-
   <!-- SEO Description -->
-  <meta name="description" content="GateGPS provides high-quality GPS tracker devices, GateGPS Dashcams, custom tracking server solutions, and white-labelling services for businesses seeking smart fleet and vehicle monitoring.
-.">
+  <meta name="description"
+    content="GateGPS provides high-quality GPS tracker devices, GateGPS Dashcams, custom tracking server solutions, and white-labelling services for businesses seeking smart fleet and vehicle monitoring.">
 
-  <!-- Keywords (optional but helpful for SEO) -->
+  <!-- Keywords -->
   <meta name="keywords"
-    content="GateGPS, GPS tracking, vehicle tracker vehicle DashCam, real-time tracking, Custom Server, GPS device Wholesale, GPS device distribution  car tracker GataGPS Tracker, smart tracker, route history, tracking platform, Dashcam, Whitelabelling, whitelabelling-Solutions, GPS tracker Installation">
+    content="GateGPS, GPS tracking, vehicle tracker vehicle DashCam, real-time tracking, Custom Server, GPS device Wholesale, GPS device distribution car tracker GataGPS Tracker, smart tracker, route history, tracking platform, Dashcam, Whitelabelling, whitelabelling-Solutions, GPS tracker Installation">
 
   <!-- Author -->
   <meta name="author" content="GateGPS">
 
-  <!-- Robots (Search Engine Instructions) -->
-  <meta name="robots" content="index, follow">
+  <!-- Robots -->
+  <meta name="robots" content="noindex, nofollow">
 
-  <!-- Theme Color (for mobile browser top bar color) -->
+  <!-- Theme Color -->
   <meta name="theme-color" content="#00AA88">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="GateGPS_Logos (2)/GateGPS_Logos/favicon.png">
-  <link rel="apple-touch-icon" href="GateGPS_Logos (2)/GateGPS_Logos/favicon.png">
-  <link rel="shortcut icon" href="GateGPS_Logos (2)/GateGPS_Logos/favicon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="shortcut icon" href="favicon.png">
 
-  <!-- Open Graph (For Facebook, WhatsApp, LinkedIn Previews) -->
+  <!-- Open Graph -->
   <meta property="og:title" content="GateGPS-Smart GPS Tracking with Lifetime Access">
   <meta property="og:description"
     content="Smart, secure GPS tracking with real-time monitoring, route history, and lifetime server access with no subscription fees.">
-  <meta property="og:image" content="GateGPS_Logos/favicon.png">
-  <meta property="og:url" content="">
+  <meta property="og:image" content="https://business.gategps.com/GateGPS_Logos%20(2)/GateGPS_Logos/favicon.png">
+  <meta property="og:url" content="https://business.gategps.com/api/api-docs/index.html">
   <meta property="og:type" content="website">
 
-  <!-- Twitter Card (for Twitter/X preview) -->
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="GateGPS – Smart GPS Tracking with Lifetime Access">
   <meta name="twitter:description"
-    content="Track your vehicles in real time with GateGPS, Get access to whitelabelling and custom server service on GPS Tracking platform . Secure, reliable, and subscription-free.">
-  <meta name="twitter:image" content="GateGPS_Logos/favicon.png">
+    content="Track your vehicles in real time with GateGPS, Get access to whitelabelling and custom server service on GPS Tracking platform. Secure, reliable, and subscription-free.">
+  <meta name="twitter:image" content="https://business.gategps.com/GateGPS_Logos%20(2)/GateGPS_Logos/favicon.png">
 
+  <title>GateGPS API Docs</title>
 
-
-
-
-
-
-
-
-
-
-
-
-  <title>GateGPS Home</title>
+  <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
 
-
+  <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
+  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
     integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
     rel="stylesheet">
 
-
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-    rel="stylesheet">
-
-
-
-
+  <!-- Animate CSS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <!-- Leaflet CSS -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 
+  <!-- GateGPS Website CSS -->
+  <link rel="stylesheet" href="home.css">
 
-
-  <link rel="stylesheet" href="../../home.css">
-
+  <!-- API Documentation CSS -->
   <link rel="stylesheet" href="api-docs.css">
-
 
 </head>
 
 <body>
 
-  <!-- navbar -->
-  <nav class="navbar bg-white  navbar-expand-lg px-2  fixed-top shadow align-items-center my-my ">
-    <div class="container d-flex align-items-center justify-content-between py-lg-1 py-1 ">
-      <a class="navbar-brand p-0" href="../../index.html">
-        <img src="../../../GateGPS_Logos (2)/GateGPS_Logos/gg1.png" alt="Logo" width="50" height="50"
-          class=" d-sm-inline-block d-none   img-fluid">
+  <!-- Navbar -->
+  <nav class="navbar bg-white navbar-expand-lg px-2 fixed-top shadow align-items-center my-my">
+    <div class="container d-flex align-items-center justify-content-between py-lg-1 py-1">
 
-        <img src="../../../GateGPS_Logos (2)/GateGPS_Logos/gg1.png" alt="Logo" width="40" height="40"
-          class=" d-sm-none d-inline-block  img-fluid">
+      <a class="navbar-brand p-0" href="https://business.gategps.com/">
+        <img src="gg1.png" alt="GateGPS Logo" width="50" height="50" class="d-sm-inline-block d-none img-fluid">
+
+        <img src="gg1.png" alt="GateGPS Logo" width="40" height="40" class="d-sm-none d-inline-block img-fluid">
       </a>
 
-
-
       <div class="d-flex d-lg-none align-items-center shooping-cart position-relative">
-        <a href="store.html" class="text-dark ">
+        <a href="https://business.gategps.com/store.html" class="text-dark">
           <i class="fa-solid fa-store" style="color: #000000;"></i>
         </a>
       </div>
-
-
-
-
 
       <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="offcanvas"
         data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
         <i class="bi bi-list navIcon"></i>
       </button>
 
-
-
-      <!-- sidebar -->
-      <div class=" sidebar offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
+      <!-- Sidebar -->
+      <div class="sidebar offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar"
         aria-labelledby="offcanvasNavbarLabel">
 
+        <!-- Sidebar Header -->
+        <div class="offcanvas-header shadow d-flex d-lg-none justify-content-between">
+          <img src="gg1.png" class="img-fluid mx-2" alt="GateGPS Logo" width="35" height="35">
 
-        <!-- sidebar header -->
-        <div class="offcanvas-header shadow  d-flex d-lg-none justify-content-between ">
-          <img src="../../../GateGPS_Logos (2)/GateGPS_Logos/gg1.png " class="img-fluid mx-2 " alt="Logo" width="35"
-            height="35">
-
-          <button type="button" class=" close-btnn  " data-bs-dismiss="offcanvas" aria-label="Close"> <i
-              class="fa-solid fa-xmark fs-1"></i> </button>
+          <button type="button" class="close-btnn" data-bs-dismiss="offcanvas" aria-label="Close">
+            <i class="fa-solid fa-xmark fs-1"></i>
+          </button>
         </div>
+
         <div class="offcanvas-body">
-          <ul class="navbar-nav  justify-content-center  d-flex align-content-center flex-grow-1">
+          <ul class="navbar-nav justify-content-center d-flex align-content-center flex-grow-1">
+
             <li class="nav-item mx-2">
-              <a class="nav-link text-black   underline-hover" aria-current="page" href="../../index.html">Home</a>
-            </li>
-            <li class="nav-item  mx-2">
-              <a class="nav-link  text-black   underline-hover" href="">API Documentation</a>
+              <a class="nav-link text-black underline-hover" aria-current="page"
+                href="https://business.gategps.com/">Home</a>
             </li>
 
-            <li class="nav-item  mx-2 dropdown">
-              <a class="nav-link   text-black  dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
+            <li class="nav-item mx-2">
+              <a class="nav-link text-black underline-hover" href="/api/api-docs/index.html">API Documentation</a>
+            </li>
+
+            <li class="nav-item mx-2 dropdown">
+              <a class="nav-link text-black dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                 aria-expanded="false">
-
-
-                <span class="underline-hover ">Solutions</span>
+                <span class="underline-hover">Solutions</span>
               </a>
+
               <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/whitelabelling.html">White Labelling</a>
+                </li>
 
-                <li><a class="dropdown-item" href="whitelabelling.html">White Labelling</a></li>
-
-                <li><a class="dropdown-item" href="custom server.html">Custom Server</a></li>
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/custom%20server.html">Custom Server</a>
+                </li>
               </ul>
             </li>
-            <li class="nav-item mx-2 dropdown">
-              <a class="nav-link text-black dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
-                aria-expanded="false">
 
+            <li class="nav-item mx-2 dropdown">
+              <a class="nav-link text-black dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
                 <span class="underline-hover">Products</span>
               </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="dashcam.html">Dashcam Device Features</a></li>
 
-                <li><a class="dropdown-item" href="GateGPS device.html">GPS Device Features</a></li>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/dashcam.html">Dashcam Device Features</a>
+                </li>
+
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGPS%20device.html">GPS Device
+                    Features</a>
+                </li>
               </ul>
             </li>
-            <li class="nav-item mx-2 dropdown">
-              <a class="nav-link text-black dropdown-toggle " href="#" role="button" data-bs-toggle="dropdown"
-                aria-expanded="false">
 
+            <li class="nav-item mx-2 dropdown">
+              <a class="nav-link text-black dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
                 <span class="underline-hover">Manual</span>
               </a>
+
               <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="GateGps manual/GC01_manual.pdf" download="GC01_manual">GC01
-                    Manual</a>
-                </li>
-                <li><a class="dropdown-item" href="GateGps manual/GC02_manual.pdf" download="GC02_manual">GC02
-                    Manual</a>
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/GC01_manual.pdf"
+                    download="GC01_manual">GC01 Manual</a>
                 </li>
 
-                <li><a class="dropdown-item" href="GateGps manual/GG_Manual.pdf" download="GG_Manual">GG
-                    Manual</a>
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/GC02_manual.pdf"
+                    download="GC02_manual">GC02 Manual</a>
                 </li>
-                <li><a class="dropdown-item" href="GateGps manual/GG411_manual.pdf" download="GG411_manual">GG 411
-                    Manual</a>
+
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/GG_Manual.pdf"
+                    download="GG_Manual">GG Manual</a>
                 </li>
-                <li><a class="dropdown-item" href="GateGps manual/GG_terminal.pdf" download="GG_terminal">GG Terminal
-                  </a>
+
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/GG411_manual.pdf"
+                    download="GG411_manual">GG 411 Manual</a>
                 </li>
-                <li><a class="dropdown-item" href="GateGps manual/manager.pdf" download="Manager_manual">Manager
-                    Manual</a>
+
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/GG_terminal.pdf"
+                    download="GG_terminal">GG Terminal</a>
+                </li>
+
+                <li>
+                  <a class="dropdown-item" href="https://business.gategps.com/GateGps%20manual/manager.pdf"
+                    download="Manager_manual">Manager Manual</a>
                 </li>
               </ul>
             </li>
+
           </ul>
-          <div class=" d-flex flex-column flex-lg-row sm-btns  gap-3 ">
+
+          <div class="d-flex flex-column flex-lg-row sm-btns gap-3">
 
             <div class="d-none d-lg-flex align-items-center shooping-cart cart-lg position-relative pe-2">
-              <a href="store.html" class="text-dark ">
+              <a href="https://business.gategps.com/store.html" class="text-dark">
                 <i class="fa-solid fa-store" style="color: #000000;"></i>
               </a>
             </div>
 
-
             <div class="d-flex align-items-center gap-2 gap-lg-0">
 
-              <button onclick="window.location.href ='mailto:gategps@philadgate.com'" class="ctn con">Contact
-                us</button>
+              <button onclick="window.location.href='mailto:gategps@philadgate.com'" class="ctn con">
+                Contact us
+              </button>
 
               <a href="tel:08139964679" class="whatsapp-link">
-                <span class="">
+                <span>
                   <i class="bi bi-telephone-fill fs-3 color-change d-inline d-lg-none"></i>
                 </span>
               </a>
 
-
               <a href="https://wa.me/2348139964679" class="whatsapp-link">
-                <span class="">
+                <span>
                   <i class="bi bi-whatsapp fs-3 color-change c-c d-inline d-lg-none"></i>
                 </span>
               </a>
+
             </div>
 
-            <button onclick="window.open('https://gategps.com', '_blank')" class="ctn">Server Login</button>
-
+            <button onclick="installerLogout()" class="ctn">
+              Sign Out
+            </button>
 
           </div>
-
         </div>
       </div>
     </div>
   </nav>
 
-
-  <!-- The whole API reference is drawn into this element -->
+  <!-- API Documentation Application -->
   <div id="ad-app" class="ad-app mt-5"></div>
 
+  <!-- Bootstrap JavaScript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- js-yaml lets the page read openapi.yaml directly when it runs on a web server and openapi.js is absent -->
+
+  <!-- YAML Parser -->
   <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
 
+  <!-- API Documentation JavaScript -->
   <script src="api-docs.js"></script>
+
+
+
+  <script>
+    async function installerLogout() {
+      try {
+        const response = await fetch("/auth/logout", {
+          method: "POST",
+          credentials: "same-origin"
+        });
+
+        if (response.ok) {
+          window.location.href = "/installer-login";
+        } else {
+          alert("Unable to sign out. Please try again.");
+        }
+      } catch (error) {
+        alert("Sign out failed. Please try again.");
+      }
+    }
+
+
+    async function checkInstallerSession() {
+      try {
+        const response = await fetch("/auth/me", {
+          method: "GET",
+          credentials: "same-origin",
+          cache: "no-store"
+        });
+
+        if (!response.ok) {
+          window.location.replace("/installer-login");
+        }
+      } catch (error) {
+        window.location.replace("/installer-login");
+      }
+    }
+
+    checkInstallerSession();
+
+    setInterval(checkInstallerSession, 60000);
+
+
+
+  </script>
+
 </body>
 
 </html>
